@@ -16,7 +16,7 @@ interface IUser {
 export = IUser;
 ````
 
-I'll refer to this file further as `IUser.ts`.
+We will refer to this file further as `IUser.ts`.
 
 ## Adding Mongoose functionality ##
 
