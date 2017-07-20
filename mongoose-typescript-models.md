@@ -23,7 +23,7 @@ We will refer to this file further as `IUser.ts`.
 ### Declaring POJO and Mongoose mixin ###
 In a separate file, we'll want to enable Mongoose ORM management for all `User` objects. To do so, we'll need to declare a mixin of our `IUser` and `mongoose.Document` - the latter interface contains ORM-based functions such as `save()`. 
 
-````
+```
 import mongoose = require("mongoose");
 
 import IUser = require("../../shared/Users/IUser");
